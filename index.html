@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prax9 - Dark Control</title>
+  <meta name="description" content="Customizable dark mode for Chrome with per-site controls, scheduling, and custom CSS.">
+  <link rel="icon" href="assets/icon128.png">
+  <style>
+    :root{--bg:#07090b;--panel:#0d1114;--panel2:#11161a;--line:#222a2f;--text:#f2f6f4;--dim:#9ca8a2;--accent:#69ff72;--accent-soft:#b7ffba;--shadow:rgba(63,255,91,.16)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 86% 2%,rgba(23,117,51,.28),transparent 34%),radial-gradient(circle at 8% 65%,rgba(22,43,92,.18),transparent 30%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+    a{color:inherit} .wrap{max-width:1100px;margin:0 auto;padding:0 24px} .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+    header{position:sticky;top:0;z-index:20;background:rgba(7,9,11,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px} .brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.02em} .brand img{width:36px;height:36px;border-radius:10px;box-shadow:0 0 24px var(--shadow)}
+    .navlinks{display:flex;gap:17px;align-items:center} .navlinks a{text-decoration:none;color:var(--dim);font-size:14px} .navlinks a:hover{color:var(--text)}
+    .cta{background:var(--accent);color:#041208!important;font-weight:900;padding:9px 15px;border-radius:10px;box-shadow:0 0 22px rgba(105,255,114,.14)}
+    .hero{padding:92px 0 62px;border-top:0} .eyebrow{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--accent);letter-spacing:.12em;text-transform:uppercase;margin-bottom:20px}
+    h1{font-size:clamp(42px,6.3vw,72px);line-height:1.02;letter-spacing:-.05em;margin:0;max-width:13ch} .grad{background:linear-gradient(90deg,#fff,var(--accent-soft) 46%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .sub{max-width:65ch;color:var(--dim);font-size:18px;margin:22px 0 0} .hero-card{margin-top:46px;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012));border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 25px 80px rgba(0,0,0,.24)} .hero-card img{width:100%;display:block;border-radius:12px;border:1px solid var(--line)}
+    section{padding:68px 0;border-top:1px solid var(--line)} .section-eyebrow{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--accent);font-size:12px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:9px} h2{font-size:31px;letter-spacing:-.03em;margin:0 0 30px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden} .cell{background:linear-gradient(180deg,var(--panel2),var(--panel));padding:28px} .cell h3{margin:0 0 7px;font-size:17px} .cell p{margin:0;color:var(--dim);font-size:14.5px} .k{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--accent);margin-bottom:8px}
+    .shots{display:flex;gap:18px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x proximity} .shots img{height:330px;border-radius:12px;border:1px solid var(--line);flex:0 0 auto;scroll-snap-align:start;background:#090b0d}
+    .trust{display:flex;flex-wrap:wrap;gap:14px 28px;color:var(--dim);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px} .trust span:before{content:"✓";color:var(--accent);margin-right:8px}
+    footer{border-top:1px solid var(--line);padding:34px 0;color:var(--dim);font-size:13px} .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:720px){.navlinks>a:not(.cta){display:none} .grid{grid-template-columns:1fr} .shots img{height:235px} .hero{padding-top:62px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand"><img src="assets/icon128.png" alt="Prax9 - Dark Control icon"><span>PRAX9</span></div>
+    <div class="navlinks"><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="privacy.html">Privacy</a><a class="cta" href="https://chromewebstore.google.com/detail/cfblfgccolcjbnhogcelpmecalapbfpb" target="_blank" rel="noopener">Chrome Web Store</a></div>
+  </div>
+</header>
+<main>
+  <section class="hero"><div class="wrap">
+    <div class="eyebrow">Website dark mode · per-site control</div>
+    <h1><span class="grad">Dark mode, tuned your way.</span></h1>
+    <p class="sub">Prax9 - Dark Control switches websites to a comfortable dark theme and gives you precise per-site control over brightness, contrast, saturation, warmth, exclusions, scheduling, and custom CSS.</p>
+    <div class="hero-card"><img src="assets/screenshot_1.png" alt="Prax9 - Dark Control running on a website"></div>
+  </div></section>
+
+  <section id="features"><div class="wrap">
+    <div class="section-eyebrow">Features</div><h2>One dark-mode toolkit for every site.</h2>
+    <div class="grid">
+      <div class="cell"><div class="k">01</div><h3>Fine-tune the look</h3><p>Adjust brightness, contrast, saturation, warmth, dimming, and intensity without changing every site the same way.</p></div>
+      <div class="cell"><div class="k">02</div><h3>Remember settings per site</h3><p>Enable, exclude, or optimize individual domains while keeping separate visual preferences for the sites you use.</p></div>
+      <div class="cell"><div class="k">03</div><h3>Automatic scheduling</h3><p>Use fixed times, system-theme matching, or optional sunrise and sunset scheduling based on your location.</p></div>
+      <div class="cell"><div class="k">04</div><h3>Custom CSS for power users</h3><p>Add per-site CSS overrides when a website needs a precise fix beyond the built-in dark-mode transformations.</p></div>
+    </div>
+  </div></section>
+
+  <section id="screenshots"><div class="wrap">
+    <div class="section-eyebrow">Screenshots</div><h2>Designed for quick control, not clutter.</h2>
+    <div class="shots"><img src="assets/screenshot_1.png" alt="Dark mode for any website"><img src="assets/screenshot_2.png" alt="Brightness, contrast, saturation and warmth controls"><img src="assets/screenshot_3.png" alt="Per-site dark-mode configuration"><img src="assets/screenshot_4.png" alt="Per-site custom CSS editor"></div>
+  </div></section>
+
+  <section><div class="wrap"><div class="trust"><span>Local settings</span><span>No ads</span><span>No developer analytics upload</span><span>No remote executable code</span><span>Manifest V3</span></div></div></section>
+</main>
+<footer><div class="wrap foot"><span class="mono">PRAX9 — Dark Control</span><div><a href="privacy.html">Privacy Policy</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSfVUMdTv2sbLqPvZRql9wXJ-_TE-MgkTRcScdmnDKo-d4ygbw/viewform?usp=publish-editor" target="_blank" rel="noopener">Contact</a></div></div></footer>
+</body>
+</html>
