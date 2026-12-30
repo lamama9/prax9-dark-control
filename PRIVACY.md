@@ -131,4 +131,4 @@ This Privacy Policy may be updated when Prax9's functionality, permissions, or p
 
 For privacy questions or feedback, use the Prax9 contact form:
 
-https://docs.google.com/forms/d/e/1FAIpQLSfVUMdTv2sbLqPvZRql9wXJ-_TE-MgkTRcScdmnDKo-d4ygbw/viewform?usp=publish-editor
+https://docs.google.com/forms/d/e/1FAIpQLScA3fw2EgbhCJa7C7v05NjefVnIxZaccrf2u4ed0Pvsta0C4A/viewform?usp=publish-editor
